@@ -1,0 +1,8 @@
+REVIEW SITES - como funciona
+
+- Cada pasta = 1 site no Cloudflare Pages (bull-soda-rise/ = bull-soda-rise-review.pages.dev)
+- _modelo/ = modelo padrão. NÃO publique essa pasta.
+- Produto novo: mande pro Claude nome, link de afiliado, foto do frasco e link do vídeo.
+  Ele cria a pasta nova pronta (conteúdo próprio do produto, não só trocar o nome).
+- Se o nome do projeto no Cloudflare for diferente de "bull-soda-rise-review",
+  troque a URL em index.html (canonical e og), sitemap.xml e robots.txt.
